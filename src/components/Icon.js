@@ -438,7 +438,7 @@ export const CircularText = ({ className, ...rest }) => (
     {...rest}
   >
     <g transform="translate(0.000000,1080.000000) scale(0.100000,-0.100000)"
-      fill={`dark:fill-light fill-dark`} stroke="none">
+      stroke="none">
       <path d="M5360 9696 c0 -18 -9 -183 -21 -366 -11 -183 -19 -334 -17 -335 2 -2
 26 -5 53 -6 l50 -3 7 108 c3 59 8 109 10 111 2 2 54 1 115 -2 l112 -6 73 -118
 c71 -117 73 -119 109 -119 21 0 44 -3 53 -6 28 -11 18 13 -58 135 l-74 120 54

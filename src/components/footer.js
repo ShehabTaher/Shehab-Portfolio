@@ -1,21 +1,29 @@
-import React from 'react'
-import Layout from './Layout'
-import Link from 'next/link'
+import Link from "next/link";
+import Layout from "./Layout";
+import { EXTERNAL_LINK_PROPS, SITE } from "@/lib/site";
 
-const footer = () => {
+const Footer = () => {
   return (
-    <footer className='w-full border-t-2 border-solid border-dark font-medium text-lg
-    dark:text-light dark:border-light sm:text-base'
+    <footer
+      className="w-full border-t-2 border-solid border-dark font-medium text-lg
+    dark:text-light dark:border-light sm:text-base"
     >
-        <Layout className='py-8 flex items-center justify-between lg:flex-col lg:py-6'>
-            <span>{new Date().getFullYear()} &copy; All Rights Reserved</span>
-            <div className='flex items-center lg:py-2'>
-            Build by&nbsp; <Link href="https://www.linkedin.com/in/shehab-taher/" target={"_blank"} className='underline underline-offset-2'>Shehab Taher</Link>
-            </div>
-            <Link href="https://github.com/ShehabTaher" target={"_blank"}>Say Hello</Link>
-        </Layout>
+      <Layout className="py-8 flex items-center justify-between lg:flex-col lg:py-6">
+        <span>{new Date().getFullYear()} &copy; All Rights Reserved</span>
+        <div className="flex items-center lg:py-2">
+          Built by&nbsp;
+          <Link
+            href={SITE.social.linkedin}
+            {...EXTERNAL_LINK_PROPS}
+            className="underline underline-offset-2"
+          >
+            {SITE.name}
+          </Link>
+        </div>
+        <Link href={SITE.email}>Say Hello</Link>
+      </Layout>
     </footer>
-  )
-}
+  );
+};
 
-export default footer
+export default Footer;

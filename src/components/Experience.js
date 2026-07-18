@@ -13,12 +13,16 @@ const Details = ({ position, company, companyLink, time, address, work }) => {
         whileInView={{y:0}}
         transition={{duration:0.5 , type:"spring"}}
         >
-            <h3 className='capitalize font-bold text-2xl sm:text-xl xs:text-lg'>{position}&nbsp;<a href={companyLink}
+            <h3 className='capitalize font-bold text-2xl sm:text-xl xs:text-lg'>{position}&nbsp;{companyLink ? (
+                <a href={companyLink}
                 target='_blank'
+                rel='noopener noreferrer'
                 className='text-primary dark:text-primaryDark capitalize'
-            >@{company}</a></h3>
-            <span className='capitalize font-me
-         text-dark/75 dark:text-light/75 xs:text-sm'>
+            >@{company}</a>
+            ) : (
+                <span className='text-primary dark:text-primaryDark capitalize'>@{company}</span>
+            )}</h3>
+            <span className='capitalize font-medium text-dark/75 dark:text-light/75 xs:text-sm'>
                 {time} | {address}
             </span>
             <p className='font-medium w-full md:text-sm'>{work}</p>
@@ -55,18 +59,18 @@ const Experience = () => {
                         position="MERN Stack Web Developer Trainee" company="GO MY Code"
                         companyLink="https://gomycode.com/EG-EN/home"
                         time="Aug 2022- Mar 2023" address="Dokki , Giza , Egypt"
-                        work="It's bootcamp Learned the latest technologies to become a great Front-end developer , interactive web applications and user interfaces with JavaScript, ES6, and React. Manage states with Redux and manipulate external APIs , Also learned the Master technologies of Back-end development: JavaScript, Node.js, Express, MongoDB, mongoose ."
+                        work="Completed an intensive MERN bootcamp focused on building interactive UIs with JavaScript, ES6, and React, managing state with Redux, consuming APIs, and backend development with Node.js, Express, MongoDB, and Mongoose."
                     />
                     <Details
-                        position="Technical Support Engineer As Officer of the Military service" company="Information technology management at The Egyptian Ministry of Defense"
-                        time="Jul,2020 - Apr,2022" address="Heliopolis , Cairo , Egypt"
-                        work=" Provided outstanding technical support to clients , Served as the primary point of contact for support relating to owned solutions and products."
+                        position="Technical Support Engineer" company="Egyptian Ministry of Defense IT"
+                        time="Jul 2020 - Apr 2022" address="Heliopolis, Cairo, Egypt"
+                        work="Provided technical support for owned solutions and products, acting as the primary point of contact for client issues."
                     />
                     <Details
                         position="Web Developer Trainee" company="PointAbility Company"
                         companyLink="https://pointability.com/"
-                        time="Aug,2018 - Sep,2019" address="Al Haram , Giza , Egypt"
-                        work="learned Front End technologies (HTML, CSS ,JAVASCRipt) and Another Programming Languages like PHP & Laravel"
+                        time="Aug 2018 - Sep 2019" address="Al Haram, Giza, Egypt"
+                        work="Learned front-end fundamentals (HTML, CSS, JavaScript) along with PHP and Laravel."
                     />
                 </ul>
             </div>
